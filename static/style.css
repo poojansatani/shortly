@@ -1,0 +1,84 @@
+/* Aakhu page: halko rang, ane card vachche */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #5987c0;
+    font-family: Arial, sans-serif;
+}
+
+/* Safed card jema badhu che */
+.card {
+    width: 100%;
+    max-width: 520px;
+    background-color: white;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    margin-top: 0;
+    text-align: center;
+    color: #1e2a4a;
+}
+
+.subtitle {
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 24px;
+}
+
+/* Input ane button ek j line ma */
+.form {
+    display: flex;
+    gap: 8px;
+}
+
+#long-url {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #d1d5db;
+    border-radius: 10px;
+}
+
+/* Box par click karo tyare blue border */
+#long-url:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+#shorten-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #2563eb;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#shorten-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Tunki link ke error no bhaag */
+#result {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    min-height: 24px;
+}
+
+#result a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#result a:hover {
+    text-decoration: underline;
+}
